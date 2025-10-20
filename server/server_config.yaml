@@ -1,0 +1,22 @@
+frontend:
+  port: 9000
+  cmd: npm --prefix ./frontend run dev
+backend:
+  port: 9001
+  cmd: uvicorn server.backend:app --host 0.0.0.0 --port 9001
+llm:
+  port: 9002
+  cmd: CUDA_VISIBLE_DEVICES=0,1,2 uvicorn server.LLM:app --host 0.0.0.0 --port 9002
+vlm:
+  port: 9003
+  cmd: CUDA_VISIBLE_DEVICES=3 uvicorn server.VLM:app --host 0.0.0.0 --port 9003
+asr:
+  port: 9004
+  cmd: CUDA_VISIBLE_DEVICES=2 uvicorn server.ASR:app --host 0.0.0.0 --port 9004
+mr:
+  port: 9005
+  cmd: uvicorn server.MR.MR:app --host 0.0.0.0 --port 9005
+afp:
+  port: 9006
+  cmd: node server/MR/AFP.js --port=9006
+  

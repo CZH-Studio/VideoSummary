@@ -1,0 +1,25 @@
+{
+  "port": 9001,
+  "services": [
+    {
+      "name": "ls",
+      "method": "get"
+    },
+    {
+      "name": "delete",
+      "method": "post"
+    },
+    {
+      "name": "info",
+      "method": "post"
+    },
+    {
+      "name": "upload",
+      "method": "ws"
+    },
+    {
+      "name": "run",
+      "method": "ws"
+    }
+  ]
+}

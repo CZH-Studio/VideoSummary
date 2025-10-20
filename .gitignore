@@ -1,0 +1,8 @@
+*.whl
+node_modules/
+.venv/
+.vscode/
+frontend/.vscode/
+frontend/node_modules/
+server/__pycache__
+server/MR/__pycache__
