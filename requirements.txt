@@ -1,0 +1,14 @@
+torch
+flash-attn
+transformers
+faster-whisper
+fastapi[all]
+accelerate
+aiofiles
+decord
+ffmpeg-python
+imageio
+opencv-python
+pyncm
+uvicorn
+wheel
